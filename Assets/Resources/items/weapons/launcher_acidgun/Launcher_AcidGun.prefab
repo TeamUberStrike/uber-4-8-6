@@ -29,6 +29,7 @@ GameObject:
   - 95: {fileID: 95632457200066912}
   - 114: {fileID: 114634108722742392}
   - 111: {fileID: 111302127217294661}
+  - 114: {fileID: 114946936116752871}
   m_Layer: 0
   m_Name: Launcher_AcidGun
   m_TagString: Untagged
@@ -477,6 +478,18 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   _shootAnimation: {fileID: 111302127217294661}
+--- !u!114 &114946936116752871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1730242686860875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae101b3c9c9ebaa862aec573e3ec31f7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _weaponAnimator: {fileID: 95632457200066912}
 --- !u!111 &111302127217294661
 Animation:
   serializedVersion: 3
